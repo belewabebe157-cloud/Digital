@@ -1,0 +1,44 @@
+/* Role & Permission Admin UI */
+.rbac-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 20px; border-bottom: 1px solid var(--border); padding-bottom: 0; }
+.rbac-tab {
+  padding: 10px 16px; font-size: 13px; font-weight: 600; color: var(--sub);
+  background: none; border: none; border-bottom: 2px solid transparent; cursor: pointer;
+  min-height: 44px; font-family: var(--font-body);
+}
+.rbac-tab.active { color: var(--teal); border-bottom-color: var(--teal); }
+.rbac-tab:hover { color: var(--navy); }
+.rbac-matrix-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 -4px; }
+.rbac-matrix { border-collapse: collapse; width: 100%; min-width: 720px; font-size: 12px; }
+.rbac-matrix th, .rbac-matrix td { border: 1px solid var(--border); padding: 8px 10px; text-align: center; }
+.rbac-matrix th { background: var(--slate); font-weight: 700; color: var(--navy); position: sticky; top: 0; z-index: 1; }
+.rbac-matrix th.rbac-feature-col { text-align: left; min-width: 200px; }
+.rbac-matrix td.rbac-feature-col { text-align: left; font-weight: 600; color: var(--navy); background: var(--slate); }
+.rbac-matrix tr.rbac-module-row td { background: rgba(13, 115, 119, 0.08); font-weight: 700; text-align: left; color: var(--teal); }
+.rbac-perm-toggle {
+  width: 36px; height: 28px; border-radius: 6px; border: 1.5px solid var(--border);
+  background: var(--white); cursor: pointer; font-size: 11px; font-weight: 700;
+  min-width: 36px; min-height: 28px; transition: all 0.15s;
+}
+.rbac-perm-toggle.on { background: var(--teal); color: #fff; border-color: var(--teal); }
+.rbac-perm-toggle:disabled { opacity: 0.4; cursor: not-allowed; }
+.rbac-role-card {
+  border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px;
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+}
+.rbac-role-card.builtin { border-left: 4px solid var(--navy); }
+.rbac-role-card.custom { border-left: 4px solid var(--gold); }
+.rbac-hierarchy-bar { height: 6px; border-radius: 3px; background: var(--muted); margin-top: 6px; max-width: 120px; }
+.rbac-hierarchy-fill { height: 100%; border-radius: 3px; background: var(--teal); }
+.rbac-module-card {
+  border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 12px;
+}
+.rbac-module-card.inactive { opacity: 0.65; background: var(--slate); }
+.rbac-live-badge {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 700;
+  color: var(--green); padding: 4px 10px; background: rgba(5, 150, 105, 0.1); border-radius: 20px;
+}
+.rbac-live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); animation: pulse 1.5s infinite; }
+@media (max-width: 768px) {
+  .rbac-matrix { min-width: 600px; font-size: 11px; }
+  .rbac-role-card { flex-direction: column; align-items: flex-start; }
+}

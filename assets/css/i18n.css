@@ -1,0 +1,125 @@
+/* Language switcher & locale typography */
+.lang-switcher-host--public .lang-switcher-btn {
+  background: rgba(12, 19, 17, 0.85);
+  border-color: rgba(16, 185, 129, 0.35);
+  color: #e5e7eb;
+}
+
+.lang-switcher-host--public .lang-menu {
+  z-index: 50;
+}
+.locale-ethiopic body,
+.locale-ethiopic .page-title,
+.locale-ethiopic .sidebar-brand-text {
+  font-family: 'Noto Sans Ethiopic', 'Noto Sans', system-ui, sans-serif;
+}
+
+.lang-switcher {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.lang-switcher-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  background: var(--white);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--navy);
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+.lang-switcher-btn:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+.lang-code {
+  min-width: 28px;
+  text-align: center;
+}
+
+.lang-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 180px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow-lg);
+  z-index: 1200;
+  overflow: hidden;
+}
+
+.lang-menu.hidden {
+  display: none;
+}
+
+.lang-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 12px 14px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-body);
+  min-height: 44px;
+}
+
+.lang-option:hover {
+  background: var(--slate);
+}
+
+.lang-option.active {
+  background: rgba(13, 115, 119, 0.1);
+  color: var(--teal);
+}
+
+.lang-option-code {
+  font-weight: 800;
+  font-size: 11px;
+  min-width: 32px;
+  color: var(--navy);
+}
+
+.lang-option-name {
+  font-size: 13px;
+}
+
+/* Text expansion — flexible headers */
+.page-header {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.page-title {
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+  line-height: 1.3;
+}
+
+.nav-item {
+  line-height: 1.35;
+}
+
+.nav-section-label {
+  line-height: 1.4;
+}
+
+@media (max-width: 768px) {
+  .lang-menu {
+    right: 0;
+    left: auto;
+    max-width: min(100vw - 24px, 220px);
+  }
+}

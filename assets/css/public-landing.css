@@ -1,0 +1,171 @@
+/* Lakeview Digital Equb — landing view (load AFTER main.css) */
+
+body[data-site-view="landing"] {
+  background: linear-gradient(145deg, #061018 0%, #0f2847 42%, #0a4a52 78%, #0c5c5f 100%) !important;
+  color: #e5e7eb;
+  position: relative;
+  overflow-x: hidden;
+}
+
+body[data-site-view="landing"]::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(ellipse at 12% 88%, rgba(45, 212, 191, 0.22) 0%, transparent 50%),
+    radial-gradient(ellipse at 88% 12%, rgba(251, 191, 36, 0.12) 0%, transparent 45%);
+  z-index: 0;
+}
+
+body[data-site-view="landing"]::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    repeating-linear-gradient(60deg, rgba(255, 255, 255, 0.02) 0, rgba(255, 255, 255, 0.02) 1px, transparent 1px, transparent 36px),
+    repeating-linear-gradient(-60deg, rgba(255, 255, 255, 0.02) 0, rgba(255, 255, 255, 0.02) 1px, transparent 1px, transparent 36px);
+}
+
+#site-landing {
+  background: transparent;
+  color: #e5e7eb;
+  font-family: 'Noto Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+  z-index: 1;
+}
+
+#site-landing h1,
+#site-landing h2,
+#site-landing h3 {
+  color: #ffffff;
+}
+
+#site-landing h1 .text-transparent {
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+#site-landing p,
+#site-landing .text-gray-400 {
+  color: #9ca3af;
+}
+
+#site-landing .text-gray-500 {
+  color: #9ca3af;
+}
+
+#site-landing .text-white,
+#site-landing strong.text-white {
+  color: #ffffff !important;
+}
+
+#site-landing footer,
+#site-landing footer p {
+  color: #6b7280;
+}
+
+#site-landing footer a.text-lv-gold {
+  color: #c8980c;
+}
+
+#site-landing footer a.text-lv-gold:hover {
+  color: #eec048;
+}
+
+#site-landing footer a.text-gray-400 {
+  color: #9ca3af;
+}
+
+.glow-gold { box-shadow: 0 0 30px rgba(200, 152, 12, 0.15); }
+.glow-emerald { box-shadow: 0 0 35px rgba(5, 150, 105, 0.25); }
+.text-glow-gold { text-shadow: 0 0 15px rgba(200, 152, 12, 0.35); }
+
+@keyframes shimmer { 100% { transform: translateX(100%); } }
+.shimmer-bg { position: relative; overflow: hidden; }
+.shimmer-bg::after {
+  position: absolute; top: 0; right: 0; bottom: 0; left: 0;
+  transform: translateX(-100%);
+  background-image: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.05) 20%, rgba(255,255,255,0.1) 60%, rgba(255,255,255,0) 100%);
+  animation: shimmer 2.5s infinite;
+  content: '';
+}
+
+body[data-site-view="landing"]::-webkit-scrollbar { width: 6px; }
+body[data-site-view="landing"]::-webkit-scrollbar-track { background: #0c1311; }
+body[data-site-view="landing"]::-webkit-scrollbar-thumb { background: #1f2e2a; border-radius: 4px; }
+body[data-site-view="landing"]::-webkit-scrollbar-thumb:hover { background: #c8980c; }
+
+.tilet-border {
+  background-image: repeating-linear-gradient(45deg,
+    #0d7377 0px, #0d7377 10px,
+    #c8980c 10px, #c8980c 20px,
+    #991b1b 20px, #991b1b 30px,
+    #c8980c 30px, #c8980c 40px);
+}
+
+@keyframes rotateTilet {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.animate-rotate-slow { animation: rotateTilet 24s linear infinite; }
+.animate-rotate-reverse { animation: rotateTilet 16s linear infinite reverse; }
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.35; }
+}
+.bg-glow-pulse { animation: pulseGlow 8s ease-in-out infinite; }
+
+/* 💎 Premium Glassmorphic Card Redesigns (Synced with Login Theme) */
+#site-landing .shimmer-bg {
+  background: rgba(15, 30, 45, 0.45) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  backdrop-filter: blur(12px) !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37) !important;
+}
+
+#site-landing #badge-boa,
+#site-landing #badge-telebirr,
+#site-landing #badge-kyc {
+  background: rgba(255, 255, 255, 0.03) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  transition: all 0.3s ease;
+}
+
+#site-landing #badge-boa:hover,
+#site-landing #badge-telebirr:hover,
+#site-landing #badge-kyc:hover {
+  background: rgba(255, 255, 255, 0.09) !important;
+  border-color: rgba(45, 212, 191, 0.4) !important;
+}
+
+#site-landing .lg\:col-span-5 > .w-full {
+  background: rgba(15, 30, 45, 0.45) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  backdrop-filter: blur(12px) !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37) !important;
+}
+
+#site-landing .lg\:col-span-5 > .w-full .border-b {
+  border-bottom-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+#site-landing section .grid > div {
+  background: linear-gradient(135deg, rgba(15, 40, 71, 0.45) 0%, rgba(10, 74, 82, 0.25) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  backdrop-filter: blur(10px) !important;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+#site-landing section .grid > div:hover {
+  transform: translateY(-4px) !important;
+  border-color: rgba(45, 212, 191, 0.5) !important;
+  box-shadow: 0 12px 40px 0 rgba(45, 212, 191, 0.18) !important;
+  background: linear-gradient(135deg, rgba(15, 40, 71, 0.6) 0%, rgba(10, 74, 82, 0.4) 100%) !important;
+}

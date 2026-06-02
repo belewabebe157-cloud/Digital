@@ -1,0 +1,32 @@
+/* Mobile-First Addendum (auto-generated) */
+@media (max-width: 768px) {
+  .main-content { padding: 16px; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+  .btn, .nav-item, .role-btn, .topbar-icon-btn, .menu-toggle { min-height: 44px; min-width: 44px; }
+  .auth-card { padding: 28px 22px; max-width: 100%; }
+  .role-grid { grid-template-columns: 1fr 1fr; }
+  .table-wrap { -webkit-overflow-scrolling: touch; }
+}
+@media (max-width: 480px) {
+  .role-grid { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .table-wrap table.responsive-cards { display: block; }
+  .table-wrap table.responsive-cards thead { display: none; }
+  .table-wrap table.responsive-cards tbody tr {
+    display: block; margin-bottom: 12px; padding: 12px;
+    border: 1px solid var(--border); border-radius: 10px;
+  }
+  .table-wrap table.responsive-cards tbody td {
+    display: flex; justify-content: space-between; padding: 6px 0;
+    border: none;
+  }
+  .table-wrap table.responsive-cards tbody td::before {
+    content: attr(data-label);
+    font-weight: 600; color: var(--sub); margin-right: 8px;
+  }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  .sidebar.open { max-height: 100vh; overflow-y: auto; }
+  .auth-card { max-height: 90vh; overflow-y: auto; }
+}

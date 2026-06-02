@@ -1,0 +1,55 @@
+/* Single-page site views — only one visible at a time */
+.site-view {
+  display: none !important;
+  min-height: 100vh;
+}
+
+#site-landing.site-view.active {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+  position: relative;
+  isolation: isolate;
+}
+
+#site-login.site-view.active {
+  display: block !important;
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  overflow-x: hidden;
+  overflow-y: auto;
+  min-height: 100vh;
+}
+
+#site-login.site-view.active #loginScreen {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+#site-app.site-view.active {
+  display: block !important;
+  min-height: 100vh;
+  position: relative;
+}
+
+#site-app #splash {
+  z-index: 10000;
+}
+
+body[data-site-view="landing"] {
+  overflow-x: hidden;
+  background-color: #060a09 !important;
+}
+
+body[data-site-view="login"] {
+  overflow: hidden;
+  background: #091527;
+}
+
+body[data-site-view="app"] {
+  overflow: auto;
+  background: var(--bg, #eef1f8);
+  color: var(--text, #1a2340);
+}

@@ -1,0 +1,107 @@
+/* Design polish — typography & layout consistency (§9 UI/UX, master doc) */
+
+/* Headings & KPI text: no synthetic stretch */
+.page-title,
+.page-sub,
+.stat-val,
+.stat-label,
+.card-title,
+.modal-title,
+.auth-title,
+.auth-sub,
+.sidebar-brand-text,
+.topbar-title,
+.ec-name,
+.ec-stat-val,
+.bid-amount,
+.guest-hero h1,
+.empty-state-title,
+.font-head {
+  font-family: var(--font-head);
+  font-synthesis: none;
+  font-stretch: normal;
+  transform: none;
+}
+
+.main-content {
+  min-width: 0;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.sidebar {
+  flex-shrink: 0;
+}
+
+.sidebar-brand-text,
+.sidebar-role-badge .rb-name,
+.sidebar-role-badge .rb-role {
+  letter-spacing: normal;
+}
+
+.role-btn .rb-name {
+  letter-spacing: normal;
+}
+
+code,
+.mono,
+.td-mono {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}
+
+/* Inline dashboard headings from JS templates */
+.main-content [style*="font-family:var(--font-head)"] {
+  letter-spacing: normal !important;
+  font-stretch: normal !important;
+}
+
+/* Chart labels */
+.chart-label span {
+  letter-spacing: normal;
+}
+
+/* Auth / forms */
+.auth-login-btn {
+  letter-spacing: normal;
+}
+
+.form-label {
+  letter-spacing: normal;
+}
+
+/* Focus & tap targets (mobile-first) */
+.btn:focus-visible,
+.nav-item:focus-visible,
+.role-btn:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 1.25rem;
+  }
+
+  .stat-val {
+    font-size: 1.375rem;
+  }
+
+  .stats-grid {
+    gap: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

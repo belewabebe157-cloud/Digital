@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-06-01T13:19:41.048Z",
+  "migration_success": true,
+  "functional_coverage_pct": 100,
+  "pages": [
+    "dashboard",
+    "guest_home",
+    "equbs",
+    "members",
+    "kyc",
+    "transactions",
+    "finance",
+    "reconciliation",
+    "draws",
+    "video",
+    "bidding",
+    "reports",
+    "audit",
+    "notifications",
+    "support",
+    "profile",
+    "settings",
+    "my_equbs",
+    "my_contributions",
+    "my_credit"
+  ],
+  "missing_functions": [],
+  "backup": "C:\\Users\\Abebaw\\Desktop\\EQUB2028\\Digital_Equb\\backups\\lakeview_equb_2026-06-01T13-19-40.html",
+  "entry": "frontend/index.html"
+}
